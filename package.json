@@ -1,6 +1,6 @@
 {
   "name": "scrubtext",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Redact secrets and PII (emails, credit cards, API keys, JWTs, private keys…) from text — zero dependencies.",
   "keywords": [
     "redact",
