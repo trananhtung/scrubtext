@@ -1,5 +1,7 @@
 # scrubtext
 
+[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#contributors-)
+
 > Redact secrets and PII from text — **emails, credit cards, API keys, JWTs, private keys, and more** — with **zero dependencies**.
 
 [![CI](https://github.com/trananhtung/scrubtext/actions/workflows/ci.yml/badge.svg)](https://github.com/trananhtung/scrubtext/actions/workflows/ci.yml)
@@ -159,6 +161,28 @@ Regex-based redaction is a strong, fast first line of defence, not a formal guar
 Free-form names, postal addresses, and novel secret formats can slip through. For
 regulated workloads, combine `scrubtext` with review and the `extraDetectors` hook for
 your domain-specific identifiers.
+
+## Contributors ✨
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind are welcome — code, docs, bug reports, ideas, reviews! See the [emoji key](https://allcontributors.org/docs/en/emoji-key) for how each contribution is recognized, and open a PR or issue to get involved.
+
+Thanks goes to these wonderful people:
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/trananhtung"><img src="https://avatars.githubusercontent.com/u/30992229?v=4?s=100" width="100px;" alt="Tung Tran"/><br /><sub><b>Tung Tran</b></sub></a><br /><a href="https://github.com/trananhtung/scrubtext/commits?author=trananhtung" title="Code">💻</a> <a href="#maintenance-trananhtung" title="Maintenance">🚧</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
 ## License
 
